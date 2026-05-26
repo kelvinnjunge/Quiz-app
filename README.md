@@ -1,4 +1,4 @@
-# Mctaba Quiz App
+#  Quiz App
 
 An interactive quiz application built using **HTML**, **CSS**, and **Vanilla JavaScript**.
 
@@ -139,12 +139,12 @@ When the user returns, the app displays their most recent result.
 # Grading System
 
 | Percentage | Grade |
-|------------|-------|
-| 90–100% | A |
-| 80–89% | B |
-| 70–79% | C |
-| 60–69% | D |
-| Below 60% | F |
+| ---------- | ----- |
+| 90–100%    | A     |
+| 80–89%     | B     |
+| 70–79%     | C     |
+| 60–69%     | D     |
+| Below 60%  | F     |
 
 ---
 
